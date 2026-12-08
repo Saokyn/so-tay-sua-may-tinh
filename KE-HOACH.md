@@ -108,3 +108,10 @@ app/
 - p13f: liên kết “Lỗi hay gặp” từ bài cũ sang bài mới. Chủ đề mới: “Mã POST, đèn báo & BIOS”, “Laptop: sạc, bản lề & điểm ảnh”, “Mã lỗi khởi động, cài & cập nhật”, “Mã lỗi thiết bị & driver”, “Màn đen, nhật ký & domain”, “Mã lỗi mạng, trình duyệt & chia sẻ”; thêm câu hỏi chẩn đoán vào nhiều triệu chứng cũ.
 - 36 hình mới (imggen/i27–i29.py, build-v10.py, render-v10.js). Service worker stsmt-v10. Tổng 234 hướng dẫn (198 sửa lỗi + 36 hướng dẫn), 45 chủ đề, 8 nhóm, 237 hình.
 - Không hướng dẫn crack, activator hay tải DLL từ trang lạ.
+
+## v11 (đã đưa lên mạng)
+- Mục mới “🧰 Thiết bị & dụng cụ”: src/p14a–p14f.js → `D.TBC` (6 nhóm), `D.TB` (81 mục), `D.TBM`; bài sửa lỗi có `g.tb[]` liên kết ngược (99 bài).
+- Nhóm: lk Linh kiện PC & laptop (15), cap Cáp & cổng kết nối (15), mang Thiết bị mạng (10), in Máy in, máy scan & vật tư (12), nv Ngoại vi & nguồn điện (8), dc Dụng cụ sửa chữa (21).
+- Route: #/tb (trang nhóm), #/tb/<nhóm> (lọc theo nhóm), #/t/<id> (chi tiết), tìm kiếm #/sk/tb/<từ khoá>; tab “🧰 Thiết bị” ở thanh dưới; yêu thích hỗ trợ `tb:<id>`.
+- Mỗi mục: Là gì, Cách nhận biết, Thông số, bảng, Hỏng hay gặp & cách test, Mua & tương thích, An toàn, Bài sửa lỗi liên quan, Cùng nhóm, Nguồn tham khảo (≥2 nguồn, link đã kiểm tra).
+- 81 hình minh hoạ tự vẽ mới (imggen/tbh.py, i30–i32.py, build-v11.py, render-v11.js), tiền tố `tb-`, CC0. Service worker stsmt-v11. Tổng 234 hướng dẫn, 81 thiết bị, 318 hình.

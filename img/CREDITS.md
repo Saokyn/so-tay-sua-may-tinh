@@ -1,6 +1,6 @@
 # Nguồn hình ảnh
 
-Tất cả 237 hình trong `app/img/` là **hình minh hoạ tự vẽ** cho Sổ tay sửa máy tính (SVG vẽ tay → WebP). Không có ảnh chụp, ảnh của bên thứ ba hay logo thương hiệu. Giấy phép: CC0.
+Tất cả 318 hình trong `app/img/` là **hình minh hoạ tự vẽ** cho Sổ tay sửa máy tính (SVG vẽ tay → WebP). Không có ảnh chụp, ảnh của bên thứ ba hay logo thương hiệu. Giấy phép: CC0.
 
 | Tệp | Loại | Mô tả |
 |---|---|---|
@@ -241,3 +241,84 @@ Tất cả 237 hình trong `app/img/` là **hình minh hoạ tự vẽ** cho S�
 | man-den-con-tro.webp | Tái tạo giao diện | Màn hình đen chỉ có con trỏ chuột, Task Manager chạy explorer.exe và khoá registry Winlogon Shell |
 | event-id.webp | Tái tạo giao diện | Bảng tra nhanh các Event ID quan trọng: 41, 6008, 1001, 7, 51, 129, 153, 55, 98, 7000, 1000, 4625 và 10016 vô hại |
 | domain-trust.webp | Tái tạo giao diện | Màn hình đăng nhập báo lỗi trust relationship và PowerShell chạy Test-ComputerSecureChannel -Repair trả về True |
+| tb-cpu-socket.webp | Vẽ minh hoạ | Socket LGA trên bo mạch với lưới điểm tiếp xúc, CPU có nắp IHS và bảng các socket Intel/AMD thường gặp |
+| tb-ram.webp | Vẽ minh hoạ | Ba thanh RAM DIMM DDR4, DIMM DDR5 và SODIMM với vị trí khấc khác nhau, kèm bảng điện áp và số chân |
+| tb-o-sata.webp | Vẽ minh hoạ | Ổ cứng HDD đĩa từ và SSD 2.5 inch với hai đầu nối SATA dữ liệu 7 chân và nguồn 15 chân |
+| tb-m2.webp | Vẽ minh hoạ | Ba thanh SSD M.2 kích thước 2280, 2260/2242 và 2230 với khấc M-key và B+M key |
+| tb-psu.webp | Vẽ minh hoạ | Bộ nguồn ATX với quạt, các đầu 24-pin, EPS, PCIe, SATA, Molex và bảng màu dây điện áp |
+| tb-12vhpwr.webp | Vẽ minh hoạ | Đầu nguồn 16 chân 12VHPWR với 12 chân nguồn, 4 chân sense và đoạn dây giữ thẳng tối thiểu 35 mm |
+| tb-mainboard.webp | Vẽ minh hoạ | Bo mạch chủ với socket CPU, khe RAM, PCIe x16, M.2, đầu 24-pin, pin CR2032 và cụm header F_PANEL |
+| tb-gpu.webp | Vẽ minh hoạ | Card đồ hoạ hai quạt với chân PCIe x16 và đầu nguồn phụ 8-pin |
+| tb-tan-nhiet.webp | Vẽ minh hoạ | Tản nhiệt khí dạng tháp và tản nước AIO hai quạt nối với block bơm |
+| tb-keo-pad.webp | Vẽ minh hoạ | Chấm keo tản nhiệt trên nắp CPU, miếng thermal pad với các độ dày và lưu ý đo pad bằng thước kẹp |
+| tb-pin-cmos.webp | Vẽ minh hoạ | Pin cúc áo CR2032 3 V và pin CMOS có dây hàn đầu nối dùng trong laptop |
+| tb-pin-laptop.webp | Vẽ minh hoạ | Khối pin laptop gồm bốn cell nối tiếp với mạch quản lý và cảnh báo pin phồng |
+| tb-sac-laptop.webp | Vẽ minh hoạ | Các đầu sạc laptop dạng tròn 7.4×5.0, 4.5×3.0 có chân ID, 5.5×2.5, Lenovo Slim Tip và ASUS 4.0×1.35 |
+| tb-sac-usbc.webp | Vẽ minh hoạ | Củ sạc USB-C Power Delivery nối bằng cáp 5 A có e-marker vào cổng sạc của laptop |
+| tb-card-wifi.webp | Vẽ minh hoạ | Card Wi-Fi và Bluetooth M.2 2230 khoá A+E với hai đầu ăng-ten MAIN và AUX |
+| tb-cap-lan.webp | Vẽ minh hoạ | Bốn đoạn cáp mạng Cat5e, Cat6, Cat6A, Cat8 cùng các kiểu chống nhiễu U/UTP, F/UTP, S/FTP |
+| tb-bam-mang.webp | Vẽ minh hoạ | Hai đầu RJ45 bấm theo chuẩn T568B và T568A với thứ tự màu dây từ chân 1 đến 8 |
+| tb-rj45.webp | Vẽ minh hoạ | Đầu RJ45 thường, đầu xuyên thấu có dây thò ra phía trước, đầu bọc kim và đầu RJ11 nhỏ hơn |
+| tb-cap-quang.webp | Vẽ minh hoạ | Sợi quang đơn mode màu vàng, đa mode màu aqua và các đầu SC/APC xanh lá, SC/UPC xanh dương, LC duplex |
+| tb-sfp.webp | Vẽ minh hoạ | Module quang SFP+ có tay kéo màu xanh dương và cáp DAC đồng nối hai đầu SFP |
+| tb-hdmi.webp | Vẽ minh hoạ | Đầu HDMI Type A, Mini HDMI và Micro HDMI cùng nhãn cáp Ultra High Speed chứng nhận |
+| tb-displayport.webp | Vẽ minh hoạ | Đầu DisplayPort có góc vát và lẫy khoá, Mini DisplayPort và cổng USB-C xuất DP Alt Mode |
+| tb-usb.webp | Vẽ minh hoạ | Các đầu USB Type-A, Type-B, Type-C, Micro-B, Micro-B 3.0 và bảng tên tốc độ USB |
+| tb-usb-c-cap.webp | Vẽ minh hoạ | Ba cáp USB-C khác khả năng: cáp sạc USB 2.0, cáp 10 Gbps có video và cáp USB4/Thunderbolt 4 có e-marker |
+| tb-thunderbolt.webp | Vẽ minh hoạ | Cổng Thunderbolt 4 có biểu tượng tia sét và dock nối hai màn hình 4K |
+| tb-vga-dvi.webp | Vẽ minh hoạ | Đầu VGA DE-15 ba hàng chân màu xanh và đầu DVI-D dual-link 24+1 chân |
+| tb-audio-35.webp | Vẽ minh hoạ | Ba giắc 3.5 mm TS, TRS và TRRS với số vạch cách điện khác nhau, kèm màu cổng âm thanh máy bàn |
+| tb-day-nguon.webp | Vẽ minh hoạ | Các đầu dây nguồn IEC C13, C5 tai chuột, C7 số 8 và C19 |
+| tb-sata-cap.webp | Vẽ minh hoạ | Cáp SATA dữ liệu màu đỏ, đầu nguồn SATA 15 chân và cảnh báo dây chuyển Molex sang SATA đúc liền |
+| tb-adapter-chuyen.webp | Vẽ minh hoạ | Sơ đồ bộ chuyển DP sang HDMI thụ động và USB-C sang HDMI 2.1 chủ động có chip |
+| tb-router.webp | Vẽ minh hoạ | Router Wi-Fi hai ăng-ten với cổng WAN màu xanh và bốn cổng LAN màu vàng |
+| tb-modem-ont.webp | Vẽ minh hoạ | Modem quang ONT với đèn PWR, PON, LOS đỏ và đầu cáp quang SC/APC xanh lá |
+| tb-switch.webp | Vẽ minh hoạ | Switch tám cổng Gigabit và minh hoạ dây nối vòng gây loop mạng |
+| tb-poe.webp | Vẽ minh hoạ | Switch PoE cấp nguồn cho access point và injector PoE cấp cho camera IP qua cáp mạng |
+| tb-access-point.webp | Vẽ minh hoạ | Access point ốp trần nối dây và bộ kích sóng repeater cắm ổ điện |
+| tb-mesh.webp | Vẽ minh hoạ | Nhà ba tầng mỗi tầng một nút mesh, nối với nhau bằng dây mạng backhaul |
+| tb-patch-panel.webp | Vẽ minh hoạ | Tủ rack với patch panel 24 cổng nối bằng dây nhảy sang switch bên dưới |
+| tb-keystone.webp | Vẽ minh hoạ | Ổ mạng âm tường với nhân keystone và khối IDC mã màu phía sau |
+| tb-wifi-chuan.webp | Vẽ minh hoạ | Biểu đồ thanh so sánh tốc độ tối đa lý thuyết từ Wi-Fi 4 đến Wi-Fi 7 |
+| tb-card-mang-usb.webp | Vẽ minh hoạ | Bộ chuyển USB sang LAN chip RTL8153 và card mạng PCIe 2.5G |
+| tb-may-in-laser.webp | Vẽ minh hoạ | Sơ đồ máy in laser với trống, trục từ, lô sấy fuser và các bước in tĩnh điện |
+| tb-may-in-phun.webp | Vẽ minh hoạ | Máy in phun với hộp mực đen và màu có đầu phun, trang nozzle check bị hở một màu |
+| tb-may-in-tank.webp | Vẽ minh hoạ | Máy in phun bình mực bên hông với bốn bình và bốn chai mực đen, xanh, hồng, vàng |
+| tb-may-in-kim.webp | Vẽ minh hoạ | Máy in kim với đầu 24 kim, băng mực ruy băng và giấy liên tục có lỗ hai bên |
+| tb-may-in-nhiet.webp | Vẽ minh hoạ | Máy in hoá đơn 80 mm và máy in tem vận chuyển 100×150 mm có mã vạch |
+| tb-muc-drum.webp | Vẽ minh hoạ | Hộp mực laser toner và trống quang dẫn OPC màu xanh lá cùng ví dụ mã hộp mực theo hãng |
+| tb-fuser.webp | Vẽ minh hoạ | Cụm lô sấy fuser với lô nhiệt màu cam và lô ép cao su, cảnh báo nhiệt độ cao |
+| tb-roller.webp | Vẽ minh hoạ | Lô kéo giấy cao su trên chồng giấy và miếng tách giấy phía dưới |
+| tb-dau-phun.webp | Vẽ minh hoạ | Đầu phun máy in phun và trang nozzle check bị hở nhiều đoạn ở màu hồng |
+| tb-waste-pad.webp | Vẽ minh hoạ | Máy in phun với thanh đo bộ thấm mực thải gần đầy và thông báo lỗi Epson, Canon |
+| tb-ma-muc.webp | Vẽ minh hoạ | Ba hộp mực ví dụ HP 17A, Canon 051, Brother TN và ghi chú về hộp chính hãng, tương thích, tái sản xuất |
+| tb-may-scan.webp | Vẽ minh hoạ | Máy scan có khay nạp giấy ADF và mặt kính phẳng, vệt sọc dọc do bụi trên dải kính |
+| tb-man-hinh.webp | Vẽ minh hoạ | Màn hình máy tính trên chân đế với các loại tấm nền IPS, VA, TN, OLED |
+| tb-ban-phim.webp | Vẽ minh hoạ | Bàn phím cơ và ba loại switch Linear màu đỏ, Tactile màu nâu, Clicky màu xanh |
+| tb-chuot.webp | Vẽ minh hoạ | Chuột máy tính với micro switch nút trái và bánh xe cuộn |
+| tb-webcam.webp | Vẽ minh hoạ | Webcam USB có đèn báo xanh và cảnh báo nắp che, phím tắt camera, quyền riêng tư |
+| tb-tai-nghe-loa.webp | Vẽ minh hoạ | Tai nghe headset có micro và chú thích hai chế độ Bluetooth A2DP và HFP |
+| tb-ups.webp | Vẽ minh hoạ | Bộ lưu điện UPS với màn hình dung lượng, ổ cắm và ắc quy 12 V bên trong |
+| tb-chong-set.webp | Vẽ minh hoạ | Ổ cắm chống sét lan truyền năm ổ với đèn báo Protected màu xanh |
+| tb-o-cung-ngoai.webp | Vẽ minh hoạ | Ổ cứng di động, USB flash, thẻ SD và microSD cùng nhắc nhở sao lưu 3-2-1 |
+| tb-tua-vit.webp | Vẽ minh hoạ | Các loại đầu vít Phillips, Torx, Pentalobe, Tri-wing, lục giác và dẹt |
+| tb-mo-vo.webp | Vẽ minh hoạ | Bộ dụng cụ mở vỏ gồm spudger nylon, que mở tam giác, giác hút và nhíp |
+| tb-esd.webp | Vẽ minh hoạ | Vòng đeo tay chống tĩnh điện nối qua điện trở 1 MΩ tới thảm ESD nối đất |
+| tb-dong-ho-do.webp | Vẽ minh hoạ | Đồng hồ vạn năng số hiển thị 19.52 V với ba lỗ cắm COM, VΩ và A |
+| tb-test-nguon.webp | Vẽ minh hoạ | Bộ test nguồn ATX màn LCD hiển thị điện áp các ray và thời gian Power Good |
+| tb-card-post.webp | Vẽ minh hoạ | Card test POST cắm khe PCIe hiển thị mã b2 cùng đèn CLK, RST và điện áp |
+| tb-test-cap-mang.webp | Vẽ minh hoạ | Máy test cáp mạng hai khối với đèn 1 đến 8, đèn số 6 không sáng báo đứt sợi |
+| tb-kim-bam.webp | Vẽ minh hoạ | Kìm bấm mạng có hàm 8P và cơ chế bánh cóc |
+| tb-tool-nhan.webp | Vẽ minh hoạ | Tool nhấn mạng impact với lưỡi 110 và khối IDC mã màu |
+| tb-do-day.webp | Vẽ minh hoạ | Máy phát tone nối vào một sợi cáp trong bó dây và que dò cảm ứng |
+| tb-mo-han.webp | Vẽ minh hoạ | Trạm hàn điều nhiệt hiển thị 350 độ C, tay hàn và giá đỡ có bùi nhùi đồng |
+| tb-may-kho.webp | Vẽ minh hoạ | Trạm khò nhiệt hiển thị 380 độ C với tay khò thổi khí nóng lên bo mạch có băng kapton che chắn |
+| tb-thiec-flux.webp | Vẽ minh hoạ | Cuộn thiếc hàn, xi lanh flux gel và cuộn bấc đồng hút thiếc |
+| tb-ipa-ve-sinh.webp | Vẽ minh hoạ | Chai cồn isopropyl 99%, bàn chải chống tĩnh điện và khăn không xơ |
+| tb-thoi-bui.webp | Vẽ minh hoạ | Bình khí nén và máy thổi bụi điện cầm tay với cảnh báo giữ cánh quạt |
+| tb-kinh-lup.webp | Vẽ minh hoạ | Kính hiển vi soi nổi hai thị kính với đèn vòng chiếu xuống bo mạch |
+| tb-usb-tester.webp | Vẽ minh hoạ | USB tester hiển thị 20.1 V 3.21 A giao thức PD 3.0, đặt giữa sạc và laptop |
+| tb-ch341a.webp | Vẽ minh hoạ | Mạch nạp CH341A có đế ZIF nối kẹp SOIC8 vào chip BIOS, kèm quy trình đọc và lưu bản gốc |
+| tb-usb-cuu-ho.webp | Vẽ minh hoạ | USB Ventoy chứa danh sách ISO hợp pháp: Windows 11, MemTest86, GParted, Clonezilla, công cụ chẩn đoán hãng |
+| tb-box-o-cung.webp | Vẽ minh hoạ | Box ổ cứng 2.5 inch, dock 3.5 inch có adapter 12 V và box SSD NVMe |
+| tb-thuoc-kep.webp | Vẽ minh hoạ | Thước kẹp điện tử đo 4.50 mm, thảm từ chia ô xếp vít và cuộn băng kapton |
